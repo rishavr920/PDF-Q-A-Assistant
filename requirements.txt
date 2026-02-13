@@ -1,0 +1,29 @@
+# LangChain & AI Frameworks
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+
+# PDF Processing (Crucial for your load_pdf function)
+unstructured[pdf]
+pytesseract
+pypdf
+pdf2image
+
+# Vector Database
+faiss-cpu
+
+# Core Dependencies
+numpy
+torch
+transformers
+sentence-transformers
+requests
+feedparser
+
+# Utilities
+python-dotenv
+tqdm
